@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página de inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Bienvenido</h1>
+        <h2 id="bienvenida"></h2>
+        <p>Has iniciado sesión correctamente.</p>
+        <button id="cerrarSesion">Cerrar sesión</button>
+
+    </div>
+
+    <div class="contenedor ancho">
+        <h2>Registro de estudiantes</h2>
+
+        <form id="formEstudiante" novalidate>
+            <div class="rejilla">
+
+                <label>Nombres
+                    <input type="text" name="nombres" placeholder="Nombres">
+                </label>
+
+                <label>Apellidos
+                    <input type="text" name="apellidos" placeholder="Apellidos">
+                </label>
+
+                <label>Tipo de documento
+                    <select name="tipoDocumento">
+                        <option value="">Seleccione...</option>
+                        <option value="CC">Cédula de ciudadanía</option>
+                        <option value="TI">Tarjeta de identidad</option>
+                        <option value="CE">Cédula de extranjería</option>
+                    </select>
+                </label>
+
+                <label>Número de documento
+                    <input type="text" name="documento" placeholder="Número de documento">
+                </label>
+
+                <label>Fecha de nacimiento
+                    <input type="date" name="fechaNacimiento">
+                </label>
+
+                <label>Género
+                    <select name="genero">
+                        <option value="">Seleccione...</option>
+                        <option value="Femenino">Femenino</option>
+                        <option value="Masculino">Masculino</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+                </label>
+
+                <label>Correo electrónico
+                    <input type="email" name="correo" placeholder="Correo electrónico">
+                </label>
+
+                <label>Teléfono
+                    <input type="tel" name="telefono" placeholder="Teléfono">
+                </label>
+
+                <label>Dirección
+                    <input type="text" name="direccion" placeholder="Dirección">
+                </label>
+
+                <label>Ciudad
+                    <input type="text" name="ciudad" placeholder="Ciudad">
+                </label>
+
+                <label>Programa de formación
+                    <input type="text" name="programa" placeholder="Programa de formación">
+                </label>
+
+                <label>Ficha
+                    <input type="text" name="ficha" placeholder="Número de ficha">
+                </label>
+
+                <label>Jornada
+                    <select name="jornada">
+                        <option value="">Seleccione...</option>
+                        <option value="Mañana">Mañana</option>
+                        <option value="Tarde">Tarde</option>
+                        <option value="Noche">Noche</option>
+                    </select>
+                </label>
+
+                <label>Nombre del acudiente
+                    <input type="text" name="acudiente" placeholder="Nombre del acudiente">
+                </label>
+
+                <label>Teléfono del acudiente
+                    <input type="tel" name="telefonoAcudiente" placeholder="Teléfono del acudiente">
+                </label>
+
+            </div>
+
+            <p id="mensajeFormulario" class="mensaje"></p>
+
+            <button type="submit">Guardar registro</button>
+        </form>
+
+        <h3>Registros guardados (<span id="totalRegistros">0</span>)</h3>
+        <div id="listaRegistros"></div>
+    </div>
+
+    <script src="js/inicio.js"></script>
+</body>
+</html>
